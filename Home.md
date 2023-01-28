@@ -5,7 +5,7 @@
 
 解压小米救砖工具包，打开`MIWIFIRepairTool.x86.exe`
 
-点浏览，选`miwifi_rb03_firmware_stable_1.2.7.bin`，再点下一步
+点浏览，选[miwifi_rb03_firmware_stable_1.2.7.bin](https://github.com/AoThen/AX6S-unlock/raw/master/miwifi_rb03_firmware_stable_1.2.7.bin)，再点下一步
 
 再选网卡，我这里是以太网1，根据实际情况选择，再点下一步
 
